@@ -193,6 +193,7 @@ a:hover {
 .nav-menu a {
   color: var(--color-text);
   font-weight: 500;
+  white-space: nowrap;
   padding: var(--spacing-xs) 0;
   position: relative;
 }
@@ -212,7 +213,7 @@ a:hover {
   width: 100%;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .nav-toggle {
     display: none;
   }
@@ -878,6 +879,79 @@ section {
 
 .back-link:hover {
   color: var(--color-primary-dark);
+}
+
+/* ===========================================
+   Unterstützen Page
+   =========================================== */
+.support-page .support-lead {
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+}
+
+.support-cta {
+  margin: var(--spacing-md) 0;
+}
+
+.support-cta .btn i {
+  margin-right: var(--spacing-xs);
+}
+
+.support-list,
+.support-steps {
+  margin: 0 0 var(--spacing-sm);
+  padding-left: 1.25rem;
+  color: var(--color-text-light);
+}
+
+.support-list li,
+.support-steps li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.support-list strong,
+.support-steps strong {
+  color: var(--color-text);
+}
+
+.support-steps strong {
+  display: block;
+}
+
+.support-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 0 0 var(--spacing-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+.support-facts dt {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary);
+  padding-top: var(--spacing-sm);
+}
+
+.support-facts dd {
+  margin: 0;
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-light);
+}
+
+@media (min-width: 768px) {
+  .support-facts {
+    grid-template-columns: 180px 1fr;
+  }
+
+  .support-facts dt,
+  .support-facts dd {
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+
+.support-note {
+  font-size: 0.875rem;
 }
 
 /* ===========================================

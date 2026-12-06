@@ -3,10 +3,10 @@ title: Gründung der Genossenschaft
 teaser: Wir sind jetzt eine Genossenschaft in Gründung.
 ---
 
-Am Nikolaustag haben wir uns am Nachmittag getroffen um unsere Genossenschaft "Zukunftshaus Karlsruhe" zu gründen.
+Am Nikolaustag haben wir uns am Nachmittag getroffen und unsere Genossenschaft „Zukunftshaus Karlsruhe“ gegründet.
 
-Im letzten Jahr haben wir in verschiedenen Konstellationen in der granzen Gruppe in Arbeitskreisen und im Kontakt mit der Stadt und den anderen Baugruppen des Baufeld-Nords gearbeitet. Nach der Bestätigung der Stadt, dass wir in die Optionsphase kommen haben wir jetzt auch den rechtlichen Rahmen für die weitere konkretisierung unseres Projekts geschaffen.
+Im vergangenen Jahr haben wir viel gearbeitet: in der ganzen Gruppe, in Arbeitskreisen und im Austausch mit der Stadt und den anderen Baugruppen im Baufeld Nord. Die Stadt hat uns bestätigt, dass wir in die Optionsphase kommen. Mit der Gründung haben wir nun auch den rechtlichen Rahmen geschaffen, um unser Projekt weiter zu konkretisieren.
 
-17 Mitglieder hat unsere Genossenschaft und einige Unterstützer. Jetzt werden wir uns von einem Genossenschaftsverband prüfen lassen und hoffen dann in spätestens 3 Monaten die Gründungsphase abzuschließen.
+Unsere Genossenschaft hat 17 Mitglieder, dazu kommen einige Unterstützer:innen. Als Nächstes prüft uns ein Genossenschaftsverband. Wir hoffen, die Gründungsphase danach in spätestens drei Monaten abschließen zu können.
 
-Parallel geht es natürlich weiter mit der Planung unseres Bauvorhabens und dessen konkretisierung.
+Parallel dazu planen wir unser Bauvorhaben weiter und arbeiten es im Detail aus.

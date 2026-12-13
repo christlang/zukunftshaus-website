@@ -117,6 +117,14 @@ function renderArticle(entry) {
         </article>`;
 }
 
+function renderTocEntry(entry) {
+  return `
+            <li>
+              <a href="#${entry.id}">${escapeHtml(entry.title)}</a>
+              <time datetime="${entry.date}">${formatDate(entry.date)}</time>
+            </li>`;
+}
+
 function replaceBlock(file, name, html) {
   const path = join(root, file);
   const source = readFileSync(path, 'utf8');
@@ -138,4 +146,5 @@ const entries = loadEntries();
 entries.sort((a, b) => b.date.localeCompare(a.date));
 
 replaceBlock('site/index.html', 'POSTITS', entries.slice(0, POSTIT_COUNT).map(renderPostit).join(''));
+replaceBlock('site/aktuelles.html', 'TOC', entries.map(renderTocEntry).join(''));
 replaceBlock('site/aktuelles.html', 'LISTE', entries.map(renderArticle).join(''));

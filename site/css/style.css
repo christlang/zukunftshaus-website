@@ -1321,6 +1321,106 @@ section {
 /* ===========================================
    Aktuelles: Blog-Seite
    =========================================== */
+.news-toc {
+  margin-bottom: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: var(--color-background-alt);
+  border-left: 4px solid var(--color-primary);
+}
+
+.legal-content .news-toc h2 {
+  margin: 0 0 var(--spacing-sm);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+}
+
+.news-toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-toc li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 var(--spacing-sm);
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.news-toc li:last-child {
+  border-bottom: none;
+}
+
+.news-toc time {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .news-toc li {
+    flex-direction: column;
+  }
+}
+
+/* Aktuelles: weniger Weißraum als auf den übrigen Textseiten */
+.legal-page.news-main {
+  padding-top: calc(var(--header-height) + var(--spacing-md));
+}
+
+.legal-content.news-page {
+  max-width: 720px;
+  padding: 0 0 var(--spacing-md);
+}
+
+.news-page h1 {
+  margin-bottom: var(--spacing-md);
+}
+
+.news-page .back-link {
+  margin-top: var(--spacing-md);
+}
+
+/* Breite Bildschirme: Themenliste als mitlaufende Spalte links neben den Beiträgen */
+@media (min-width: 1200px) {
+  .legal-content.news-page {
+    max-width: calc(720px + 300px + var(--spacing-md));
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    column-gap: var(--spacing-md);
+    align-items: start;
+  }
+
+  .news-page > * {
+    grid-column: 2;
+  }
+
+  .news-page > .news-toc {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    position: sticky;
+    top: calc(var(--header-height) + var(--spacing-sm));
+    margin-bottom: 0;
+  }
+
+  .news-page .news-toc {
+    padding: var(--spacing-sm);
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+
+  .news-page .news-toc li {
+    flex-direction: column;
+    padding: 0.5rem 0;
+  }
+
+  .news-page .news-toc time {
+    font-size: 0.8125rem;
+  }
+}
+
 .news-entry {
   padding: var(--spacing-md) 0;
   border-bottom: 1px solid var(--color-border);

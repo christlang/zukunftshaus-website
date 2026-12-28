@@ -1443,6 +1443,21 @@ section {
   font-weight: var(--font-weight-medium);
 }
 
+.news-portrait {
+  display: block;
+  width: 100%;
+  max-width: 268px;
+  height: auto;
+  margin: 0 0 var(--spacing-sm);
+}
+
+@media (min-width: 768px) {
+  .news-portrait {
+    float: right;
+    margin-left: var(--spacing-md);
+  }
+}
+
 .footer-bottom a {
   color: rgba(255, 255, 255, 0.7);
 }

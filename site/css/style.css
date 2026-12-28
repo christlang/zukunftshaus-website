@@ -1359,6 +1359,17 @@ section {
   white-space: nowrap;
 }
 
+/* Aktuell gelesener Artikel (gesetzt in js/main.js) */
+.news-toc li.active {
+  background-color: rgba(91, 138, 78, 0.14);
+  box-shadow: -0.5rem 0 0 rgba(91, 138, 78, 0.14), 0.5rem 0 0 rgba(91, 138, 78, 0.14);
+}
+
+.news-toc li.active a {
+  color: var(--color-primary-dark);
+  font-weight: var(--font-weight-medium);
+}
+
 @media (max-width: 767px) {
   .news-toc li {
     flex-direction: column;
@@ -1403,6 +1414,8 @@ section {
     position: sticky;
     top: calc(var(--header-height) + var(--spacing-sm));
     margin-bottom: 0;
+    max-height: calc(100vh - var(--header-height) - 2 * var(--spacing-sm));
+    overflow-y: auto;
   }
 
   .news-page .news-toc {
